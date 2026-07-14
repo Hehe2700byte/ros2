@@ -1,0 +1,4 @@
+[console_scripts]
+learn_thread = demo_python_pkg.learn_thread:main
+python_node = demo_python_pkg.python_node:main
+
