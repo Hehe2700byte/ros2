@@ -1,0 +1,41 @@
+[0.015s] Invoking command in '/home/he2700/ros2/chapt3/topic_ws/build/demo_cpp_topic': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/he2700/ros2/chapt3/topic_ws/src/demo_cpp_topic -DCMAKE_INSTALL_PREFIX=/home/he2700/ros2/chapt3/topic_ws/install/demo_cpp_topic
+[0.178s] -- The C compiler identification is GNU 11.4.0
+[0.335s] -- The CXX compiler identification is GNU 11.4.0
+[0.363s] -- Detecting C compiler ABI info
+[0.465s] -- Detecting C compiler ABI info - done
+[0.469s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.470s] -- Detecting C compile features
+[0.470s] -- Detecting C compile features - done
+[0.474s] -- Detecting CXX compiler ABI info
+[0.544s] -- Detecting CXX compiler ABI info - done
+[0.547s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.547s] -- Detecting CXX compile features
+[0.547s] -- Detecting CXX compile features - done
+[0.553s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.651s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.728s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.774s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.778s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.788s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.803s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.821s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.869s] [31mCMake Error at CMakeLists.txt:11 (find_package):
+[0.869s]   By not providing "Findturtulesim.cmake" in CMAKE_MODULE_PATH this project
+[0.869s]   has asked CMake to find a package configuration file provided by
+[0.869s]   "turtulesim", but CMake did not find one.
+[0.869s] 
+[0.869s]   Could not find a package configuration file provided by "turtulesim" with
+[0.869s]   any of the following names:
+[0.869s] 
+[0.869s]     turtulesimConfig.cmake
+[0.869s]     turtulesim-config.cmake
+[0.869s] 
+[0.869s]   Add the installation prefix of "turtulesim" to CMAKE_PREFIX_PATH or set
+[0.869s]   "turtulesim_DIR" to a directory containing one of the above files.  If
+[0.869s]   "turtulesim" provides a separate development package or SDK, be sure it has
+[0.869s]   been installed.
+[0.869s] 
+[0.869s] [0m
+[0.869s] -- Configuring incomplete, errors occurred!
+[0.870s] See also "/home/he2700/ros2/chapt3/topic_ws/build/demo_cpp_topic/CMakeFiles/CMakeOutput.log".
+[0.875s] Invoked command in '/home/he2700/ros2/chapt3/topic_ws/build/demo_cpp_topic' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/he2700/ros2/chapt3/topic_ws/src/demo_cpp_topic -DCMAKE_INSTALL_PREFIX=/home/he2700/ros2/chapt3/topic_ws/install/demo_cpp_topic

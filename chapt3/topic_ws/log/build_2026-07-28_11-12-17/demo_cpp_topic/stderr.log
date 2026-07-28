@@ -1,0 +1,17 @@
+[31mCMake Error at CMakeLists.txt:11 (find_package):
+  By not providing "Findturtulesim.cmake" in CMAKE_MODULE_PATH this project
+  has asked CMake to find a package configuration file provided by
+  "turtulesim", but CMake did not find one.
+
+  Could not find a package configuration file provided by "turtulesim" with
+  any of the following names:
+
+    turtulesimConfig.cmake
+    turtulesim-config.cmake
+
+  Add the installation prefix of "turtulesim" to CMAKE_PREFIX_PATH or set
+  "turtulesim_DIR" to a directory containing one of the above files.  If
+  "turtulesim" provides a separate development package or SDK, be sure it has
+  been installed.
+
+[0m
