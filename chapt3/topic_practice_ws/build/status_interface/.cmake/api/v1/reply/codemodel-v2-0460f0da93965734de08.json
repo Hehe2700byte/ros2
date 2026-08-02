@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-746da18062fdff845d22.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "status_interface__py",
+					"jsonFile" : "directory-status_interface__py-8d930fee2161c24dba2f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface/status_interface__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "status_interface__rs",
+					"jsonFile" : "directory-status_interface__rs-4e707bc39847df123d40.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface/status_interface__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "status_interface",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_status_interface_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_status_interface_egg-c8970747591fe0d3ddc1.json",
+					"name" : "ament_cmake_python_build_status_interface_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_status_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_status_interface-52d2666b165f05939a33.json",
+					"name" : "ament_cmake_python_copy_status_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_interface-86bc1d0cea7881b218bc.json",
+					"name" : "status_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_interface__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_interface__cpp-c4104b617c28c8f38680.json",
+					"name" : "status_interface__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "status_interface__py::@190f15a0f36a8c92288e",
+					"jsonFile" : "target-status_interface__py-c7583fddf54aef03e908.json",
+					"name" : "status_interface__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_interface__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_interface__rosidl_generator_c-d509209ebc1c63a5f869.json",
+					"name" : "status_interface__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_interface__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_interface__rosidl_generator_py-4f837e233048ab6a33fd.json",
+					"name" : "status_interface__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_interface__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_interface__rosidl_typesupport_c-398c4a65fe01c9cbc779.json",
+					"name" : "status_interface__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_interface__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_interface__rosidl_typesupport_c__pyext-2e4fb870e48476e80d9c.json",
+					"name" : "status_interface__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_interface__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_interface__rosidl_typesupport_cpp-3de93273aae4d50cd83e.json",
+					"name" : "status_interface__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_interface__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_interface__rosidl_typesupport_fastrtps_c-372eeb4e41c7552d44ea.json",
+					"name" : "status_interface__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_interface__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_interface__rosidl_typesupport_fastrtps_c__pyext-b6a3f6b59158bb04d28d.json",
+					"name" : "status_interface__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_interface__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_interface__rosidl_typesupport_fastrtps_cpp-8bbcc1b6500af20a9ada.json",
+					"name" : "status_interface__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_interface__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_interface__rosidl_typesupport_introspection_c-e06c4e03bdb48b604e12.json",
+					"name" : "status_interface__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_interface__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_interface__rosidl_typesupport_introspection_c__pyext-576ed3d49191c28835a5.json",
+					"name" : "status_interface__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_interface__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_interface__rosidl_typesupport_introspection_cpp-38bb4cc9c570f75f3a13.json",
+					"name" : "status_interface__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "status_interface__rs::@98931dca6dfd2db9b8f1",
+					"jsonFile" : "target-status_interface__rs-9ae8c22325ef2a5f7eb1.json",
+					"name" : "status_interface__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_interface_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_interface_uninstall-9d2fbc1412369009ed46.json",
+					"name" : "status_interface_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-137585943d976c7fd2ab.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface",
+		"source" : "/home/he2700/ros2/chapt3/topic_practice_ws/src/status_interface"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

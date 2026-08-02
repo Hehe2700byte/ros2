@@ -1,0 +1,6 @@
+{
+  "package_name": "status_interface",
+  "non_idl_tuples": [
+    "/home/he2700/ros2/chapt3/topic_practice_ws/src/status_interface:msg/SystemStatus.msg"
+  ]
+}

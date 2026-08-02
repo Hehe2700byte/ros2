@@ -1,0 +1,25 @@
+[0.346s] Invoking command in '/home/he2700/ros2/chapt3/topic_practice_ws/src/status_pub': PYTHONPATH=/home/he2700/ros2/chapt3/topic_practice_ws/build/status_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/he2700/ros2/chapt3/topic_practice_ws/install/status_pub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_pub build --build-base /home/he2700/ros2/chapt3/topic_practice_ws/build/status_pub/build install --record /home/he2700/ros2/chapt3/topic_practice_ws/build/status_pub/install.log --install-scripts $base/lib/status_pub --single-version-externally-managed install_data
+[0.464s] running egg_info
+[0.464s] writing ../../build/status_pub/status_pub.egg-info/PKG-INFO
+[0.464s] writing dependency_links to ../../build/status_pub/status_pub.egg-info/dependency_links.txt
+[0.464s] writing entry points to ../../build/status_pub/status_pub.egg-info/entry_points.txt
+[0.465s] writing requirements to ../../build/status_pub/status_pub.egg-info/requires.txt
+[0.465s] writing top-level names to ../../build/status_pub/status_pub.egg-info/top_level.txt
+[0.466s] reading manifest file '../../build/status_pub/status_pub.egg-info/SOURCES.txt'
+[0.466s] adding license file 'LICENSE'
+[0.466s] writing manifest file '../../build/status_pub/status_pub.egg-info/SOURCES.txt'
+[0.466s] running build
+[0.466s] running build_py
+[0.467s] copying status_pub/sys_status_pub.py -> /home/he2700/ros2/chapt3/topic_practice_ws/build/status_pub/build/lib/status_pub
+[0.467s] running install
+[0.467s] running install_lib
+[0.467s] copying /home/he2700/ros2/chapt3/topic_practice_ws/build/status_pub/build/lib/status_pub/sys_status_pub.py -> /home/he2700/ros2/chapt3/topic_practice_ws/install/status_pub/lib/python3.10/site-packages/status_pub
+[0.467s] byte-compiling /home/he2700/ros2/chapt3/topic_practice_ws/install/status_pub/lib/python3.10/site-packages/status_pub/sys_status_pub.py to sys_status_pub.cpython-310.pyc
+[0.468s] running install_data
+[0.468s] running install_egg_info
+[0.469s] removing '/home/he2700/ros2/chapt3/topic_practice_ws/install/status_pub/lib/python3.10/site-packages/status_pub-0.0.0-py3.10.egg-info' (and everything under it)
+[0.469s] Copying ../../build/status_pub/status_pub.egg-info to /home/he2700/ros2/chapt3/topic_practice_ws/install/status_pub/lib/python3.10/site-packages/status_pub-0.0.0-py3.10.egg-info
+[0.470s] running install_scripts
+[0.481s] Installing sys_status_pub script to /home/he2700/ros2/chapt3/topic_practice_ws/install/status_pub/lib/status_pub
+[0.482s] writing list of installed files to '/home/he2700/ros2/chapt3/topic_practice_ws/build/status_pub/install.log'
+[0.496s] Invoked command in '/home/he2700/ros2/chapt3/topic_practice_ws/src/status_pub' returned '0': PYTHONPATH=/home/he2700/ros2/chapt3/topic_practice_ws/build/status_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/he2700/ros2/chapt3/topic_practice_ws/install/status_pub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_pub build --build-base /home/he2700/ros2/chapt3/topic_practice_ws/build/status_pub/build install --record /home/he2700/ros2/chapt3/topic_practice_ws/build/status_pub/install.log --install-scripts $base/lib/status_pub --single-version-externally-managed install_data

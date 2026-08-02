@@ -1,0 +1,29 @@
+[0.012s] Invoking command in '/home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/he2700/ws_moveit/install/moveit_configs_utils:/home/he2700/ws_moveit/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake /home/he2700/ros2/chapt3/topic_practice_ws/src/status_interface -DCMAKE_INSTALL_PREFIX=/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface
+[0.161s] -- The C compiler identification is GNU 11.4.0
+[0.285s] -- The CXX compiler identification is GNU 11.4.0
+[0.299s] -- Detecting C compiler ABI info
+[0.378s] -- Detecting C compiler ABI info - done
+[0.380s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.381s] -- Detecting C compile features
+[0.382s] -- Detecting C compile features - done
+[0.385s] -- Detecting CXX compiler ABI info
+[0.466s] -- Detecting CXX compiler ABI info - done
+[0.467s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.467s] -- Detecting CXX compile features
+[0.467s] -- Detecting CXX compile features - done
+[0.478s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.591s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.721s] -- Found builtin_interfaces: 1.2.3 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.782s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.794s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.812s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.835s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.862s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.882s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.901s] [31mCMake Error at CMakeLists.txt:13 (rosidl_generator_interface):
+[0.902s]   Unknown CMake command "rosidl_generator_interface".
+[0.902s] 
+[0.902s] [0m
+[0.902s] -- Configuring incomplete, errors occurred!
+[0.902s] See also "/home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface/CMakeFiles/CMakeOutput.log".
+[0.905s] Invoked command in '/home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/he2700/ws_moveit/install/moveit_configs_utils:/home/he2700/ws_moveit/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake /home/he2700/ros2/chapt3/topic_practice_ws/src/status_interface -DCMAKE_INSTALL_PREFIX=/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface

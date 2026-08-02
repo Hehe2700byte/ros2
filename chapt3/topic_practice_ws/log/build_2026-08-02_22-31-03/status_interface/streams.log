@@ -1,0 +1,229 @@
+[0.009s] Invoking command in '/home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/he2700/ws_moveit/install/moveit_configs_utils:/home/he2700/ws_moveit/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake /home/he2700/ros2/chapt3/topic_practice_ws/src/status_interface -DCMAKE_INSTALL_PREFIX=/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface
+[0.022s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.123s] -- Found builtin_interfaces: 1.2.3 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.136s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.137s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.140s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.146s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.154s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.161s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.319s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.521s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.594s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.609s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[0.613s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.642s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[0.642s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.642s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.642s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.654s] -- Found PythonExtra: .so  
+[0.733s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.786s] -- Added test 'lint_cmake' to check CMake code style
+[0.787s] -- Added test 'xmllint' to check XML markup files
+[0.792s] -- Configuring done
+[0.814s] -- Generating done
+[0.820s] -- Build files have been written to: /home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface
+[0.824s] Invoked command in '/home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/he2700/ws_moveit/install/moveit_configs_utils:/home/he2700/ws_moveit/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake /home/he2700/ros2/chapt3/topic_practice_ws/src/status_interface -DCMAKE_INSTALL_PREFIX=/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface
+[0.825s] Invoking command in '/home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/he2700/ws_moveit/install/moveit_configs_utils:/home/he2700/ws_moveit/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --build /home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface -- -j6 -l6
+[0.864s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.877s] [  6%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[0.878s] [  9%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.882s] [  9%] Built target ament_cmake_python_copy_status_interface
+[1.038s] running egg_info
+[1.038s] creating status_interface.egg-info
+[1.038s] writing status_interface.egg-info/PKG-INFO
+[1.038s] writing dependency_links to status_interface.egg-info/dependency_links.txt
+[1.038s] writing top-level names to status_interface.egg-info/top_level.txt
+[1.038s] writing manifest file 'status_interface.egg-info/SOURCES.txt'
+[1.038s] reading manifest file 'status_interface.egg-info/SOURCES.txt'
+[1.038s] writing manifest file 'status_interface.egg-info/SOURCES.txt'
+[1.038s] [  9%] Built target status_interface__rs
+[1.050s] [ 12%] [32mBuilding C object CMakeFiles/status_interface__rosidl_generator_c.dir/rosidl_generator_c/status_interface/msg/detail/system_status__functions.c.o[0m
+[1.054s] [ 12%] Built target ament_cmake_python_build_status_interface_egg
+[1.055s] [ 12%] Built target status_interface__cpp
+[1.065s] [ 15%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.066s] [ 18%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.066s] [ 21%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.118s] [ 25%] [32m[1mLinking C shared library libstatus_interface__rosidl_generator_c.so[0m
+[1.153s] [ 25%] Built target status_interface__rosidl_generator_c
+[1.164s] [ 28%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.169s] [ 31%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.170s] [ 34%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.187s] [ 37%] [32mBuilding CXX object CMakeFiles/status_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/status_interface/msg/system_status__type_support.cpp.o[0m
+[1.202s] [ 40%] [32mBuilding CXX object CMakeFiles/status_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/status_interface/msg/detail/system_status__type_support.cpp.o[0m
+[1.219s] [ 43%] [32mBuilding CXX object CMakeFiles/status_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/status_interface/msg/detail/dds_fastrtps/system_status__type_support.cpp.o[0m
+[1.303s] [ 46%] [32mBuilding CXX object CMakeFiles/status_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/status_interface/msg/detail/system_status__type_support_c.cpp.o[0m
+[1.339s] [ 50%] [32mBuilding C object CMakeFiles/status_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/status_interface/msg/detail/system_status__type_support.c.o[0m
+[1.355s] [ 53%] [32mBuilding CXX object CMakeFiles/status_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/status_interface/msg/system_status__type_support.cpp.o[0m
+[1.377s] [ 56%] [32m[1mLinking C shared library libstatus_interface__rosidl_typesupport_introspection_c.so[0m
+[1.386s] [ 59%] [32m[1mLinking CXX shared library libstatus_interface__rosidl_typesupport_c.so[0m
+[1.415s] [ 59%] Built target status_interface__rosidl_typesupport_introspection_c
+[1.424s] [ 59%] Built target status_interface__rosidl_typesupport_c
+[1.439s] [ 62%] [32m[1mLinking CXX shared library libstatus_interface__rosidl_typesupport_cpp.so[0m
+[1.477s] [ 62%] Built target status_interface__rosidl_typesupport_cpp
+[1.534s] [ 65%] [32m[1mLinking CXX shared library libstatus_interface__rosidl_typesupport_introspection_cpp.so[0m
+[1.565s] [ 68%] [32m[1mLinking CXX shared library libstatus_interface__rosidl_typesupport_fastrtps_c.so[0m
+[1.567s] [ 71%] [32m[1mLinking CXX shared library libstatus_interface__rosidl_typesupport_fastrtps_cpp.so[0m
+[1.585s] [ 71%] Built target status_interface__rosidl_typesupport_introspection_cpp
+[1.623s] [ 71%] Built target status_interface__rosidl_typesupport_fastrtps_cpp
+[1.624s] [ 71%] Built target status_interface__rosidl_typesupport_fastrtps_c
+[1.643s] [ 71%] Built target status_interface
+[1.661s] [ 75%] [34m[1mGenerating Python code for ROS interfaces[0m
+[1.821s] [ 75%] Built target status_interface__py
+[1.842s] [ 78%] [32mBuilding C object CMakeFiles/status_interface__rosidl_generator_py.dir/rosidl_generator_py/status_interface/msg/_system_status_s.c.o[0m
+[1.955s] [ 81%] [32m[1mLinking C shared library rosidl_generator_py/status_interface/libstatus_interface__rosidl_generator_py.so[0m
+[1.988s] [ 81%] Built target status_interface__rosidl_generator_py
+[2.007s] [ 84%] [32mBuilding C object CMakeFiles/status_interface__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/status_interface/_status_interface_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[2.007s] [ 87%] [32mBuilding C object CMakeFiles/status_interface__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/status_interface/_status_interface_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[2.008s] [ 90%] [32mBuilding C object CMakeFiles/status_interface__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/status_interface/_status_interface_s.ep.rosidl_typesupport_c.c.o[0m
+[2.066s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/status_interface/status_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.066s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/status_interface/status_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.069s] [100%] [32m[1mLinking C shared library rosidl_generator_py/status_interface/status_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.096s] [100%] Built target status_interface__rosidl_typesupport_c__pyext
+[2.096s] [100%] Built target status_interface__rosidl_typesupport_fastrtps_c__pyext
+[2.096s] [100%] Built target status_interface__rosidl_typesupport_introspection_c__pyext
+[2.106s] Invoked command in '/home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/he2700/ws_moveit/install/moveit_configs_utils:/home/he2700/ws_moveit/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --build /home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface -- -j6 -l6
+[2.117s] Invoking command in '/home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/he2700/ws_moveit/install/moveit_configs_utils:/home/he2700/ws_moveit/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --install /home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface
+[2.125s] -- Install configuration: ""
+[2.125s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/ament_index/resource_index/rosidl_interfaces/status_interface
+[2.125s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/system_status.h
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/system_status__functions.h
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/system_status__struct.h
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/system_status__type_support.h
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/system_status__functions.c
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/rosidl_generator_c__visibility_control.h
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/environment/library_path.sh
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/environment/library_path.dsv
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_generator_c.so
+[2.126s] -- Set runtime path of "/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_generator_c.so" to ""
+[2.126s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface
+[2.126s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg
+[2.126s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/system_status__rosidl_typesupport_fastrtps_c.h
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_typesupport_fastrtps_c.so
+[2.126s] -- Set runtime path of "/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_typesupport_fastrtps_c.so" to ""
+[2.126s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface
+[2.126s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg
+[2.126s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail
+[2.126s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/system_status__traits.hpp
+[2.127s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/system_status__struct.hpp
+[2.127s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/system_status__type_support.hpp
+[2.127s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/system_status__builder.hpp
+[2.127s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.127s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/system_status.hpp
+[2.127s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface
+[2.127s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg
+[2.127s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail
+[2.127s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/dds_fastrtps
+[2.127s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/system_status__rosidl_typesupport_fastrtps_cpp.hpp
+[2.127s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.127s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_typesupport_fastrtps_cpp.so
+[2.127s] -- Set runtime path of "/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_typesupport_fastrtps_cpp.so" to ""
+[2.127s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface
+[2.128s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg
+[2.128s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail
+[2.128s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/system_status__rosidl_typesupport_introspection_c.h
+[2.128s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/system_status__type_support.c
+[2.128s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.128s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_typesupport_introspection_c.so
+[2.128s] -- Set runtime path of "/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_typesupport_introspection_c.so" to ""
+[2.128s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_typesupport_c.so
+[2.128s] -- Set runtime path of "/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_typesupport_c.so" to ""
+[2.128s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface
+[2.128s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg
+[2.128s] -- Up-to-date: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail
+[2.128s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/system_status__type_support.cpp
+[2.128s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/include/status_interface/status_interface/msg/detail/system_status__rosidl_typesupport_introspection_cpp.hpp
+[2.128s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_typesupport_introspection_cpp.so
+[2.129s] -- Set runtime path of "/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_typesupport_introspection_cpp.so" to ""
+[2.129s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_typesupport_cpp.so
+[2.129s] -- Set runtime path of "/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_typesupport_cpp.so" to ""
+[2.129s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/environment/pythonpath.sh
+[2.129s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/environment/pythonpath.dsv
+[2.129s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface-0.0.0-py3.10.egg-info
+[2.129s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface-0.0.0-py3.10.egg-info/PKG-INFO
+[2.129s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface-0.0.0-py3.10.egg-info/top_level.txt
+[2.129s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface-0.0.0-py3.10.egg-info/SOURCES.txt
+[2.129s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface-0.0.0-py3.10.egg-info/dependency_links.txt
+[2.129s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface
+[2.130s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/status_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.130s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/libstatus_interface__rosidl_generator_py.so
+[2.130s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/__init__.py
+[2.130s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/_status_interface_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.130s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/_status_interface_s.ep.rosidl_typesupport_c.c
+[2.130s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/status_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.130s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/_status_interface_s.ep.rosidl_typesupport_introspection_c.c
+[2.130s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/msg
+[2.130s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/msg/_system_status_s.c
+[2.130s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/msg/__init__.py
+[2.130s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/msg/_system_status.py
+[2.130s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/status_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.152s] Listing '/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface'...
+[2.152s] Compiling '/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/__init__.py'...
+[2.152s] Listing '/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/msg'...
+[2.152s] Compiling '/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/msg/__init__.py'...
+[2.152s] Compiling '/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/msg/_system_status.py'...
+[2.154s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/status_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.154s] -- Set runtime path of "/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/status_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.154s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/status_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.155s] -- Set runtime path of "/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/status_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.155s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/status_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.155s] -- Set runtime path of "/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/local/lib/python3.10/dist-packages/status_interface/status_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.155s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_generator_py.so
+[2.155s] -- Set runtime path of "/home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/lib/libstatus_interface__rosidl_generator_py.so" to ""
+[2.155s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/ament_index/resource_index/rust_packages/status_interface
+[2.155s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/rust
+[2.155s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/rust/src
+[2.155s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/rust/src/lib.rs
+[2.155s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/rust/src/msg.rs
+[2.155s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/rust/src/msg
+[2.155s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/rust/src/msg/rmw.rs
+[2.155s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/rust/build.rs
+[2.155s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/rust/Cargo.toml
+[2.156s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/msg/SystemStatus.idl
+[2.156s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/msg/SystemStatus.msg
+[2.156s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/ament_index/resource_index/package_run_dependencies/status_interface
+[2.156s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/ament_index/resource_index/parent_prefix_path/status_interface
+[2.156s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/environment/ament_prefix_path.sh
+[2.156s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/environment/ament_prefix_path.dsv
+[2.156s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/environment/path.sh
+[2.156s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/environment/path.dsv
+[2.156s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/local_setup.bash
+[2.156s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/local_setup.sh
+[2.156s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/local_setup.zsh
+[2.156s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/local_setup.dsv
+[2.156s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/package.dsv
+[2.156s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/ament_index/resource_index/packages/status_interface
+[2.157s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/export_status_interface__rosidl_generator_cExport.cmake
+[2.157s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/export_status_interface__rosidl_generator_cExport-noconfig.cmake
+[2.157s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/export_status_interface__rosidl_typesupport_fastrtps_cExport.cmake
+[2.157s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/export_status_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.157s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/export_status_interface__rosidl_generator_cppExport.cmake
+[2.157s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/export_status_interface__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.157s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/export_status_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.157s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/status_interface__rosidl_typesupport_introspection_cExport.cmake
+[2.157s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/status_interface__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.157s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/status_interface__rosidl_typesupport_cExport.cmake
+[2.157s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/status_interface__rosidl_typesupport_cExport-noconfig.cmake
+[2.157s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/status_interface__rosidl_typesupport_introspection_cppExport.cmake
+[2.157s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/status_interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/status_interface__rosidl_typesupport_cppExport.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/status_interface__rosidl_typesupport_cppExport-noconfig.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/export_status_interface__rosidl_generator_pyExport.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/export_status_interface__rosidl_generator_pyExport-noconfig.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/rosidl_cmake-extras.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/ament_cmake_export_libraries-extras.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/ament_cmake_export_targets-extras.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/status_interfaceConfig.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/cmake/status_interfaceConfig-version.cmake
+[2.158s] -- Installing: /home/he2700/ros2/chapt3/topic_practice_ws/install/status_interface/share/status_interface/package.xml
+[2.160s] Invoked command in '/home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/he2700/ws_moveit/install/moveit_configs_utils:/home/he2700/ws_moveit/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --install /home/he2700/ros2/chapt3/topic_practice_ws/build/status_interface

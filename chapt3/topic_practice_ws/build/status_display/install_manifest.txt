@@ -1,0 +1,17 @@
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/lib/status_display/hello_qt
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/lib/status_display/sys_status_sub
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/ament_index/resource_index/package_run_dependencies/status_display
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/ament_index/resource_index/parent_prefix_path/status_display
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.sh
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.dsv
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/status_display/environment/path.sh
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/status_display/environment/path.dsv
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/status_display/local_setup.bash
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/status_display/local_setup.sh
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/status_display/local_setup.zsh
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/status_display/local_setup.dsv
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/status_display/package.dsv
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/ament_index/resource_index/packages/status_display
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig.cmake
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig-version.cmake
+/home/he2700/ros2/chapt3/topic_practice_ws/install/status_display/share/status_display/package.xml
