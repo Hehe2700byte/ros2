@@ -1,0 +1,236 @@
+[0.010s] Invoking command in '/home/he2700/ros2/chapt4/ws_chapt4/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/he2700/ws_moveit/install/moveit_configs_utils:/home/he2700/ws_moveit/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake /home/he2700/ros2/chapt4/ws_chapt4/src/chapt4_interfaces -DCMAKE_INSTALL_PREFIX=/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces
+[0.021s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.092s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.102s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.104s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.108s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.112s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.119s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.145s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.319s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.598s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.700s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.718s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[0.723s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.751s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[0.751s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.751s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.751s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.763s] -- Found PythonExtra: .so  
+[0.880s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.928s] -- Added test 'lint_cmake' to check CMake code style
+[0.930s] -- Added test 'xmllint' to check XML markup files
+[0.933s] -- Configuring done
+[0.954s] -- Generating done
+[0.960s] -- Build files have been written to: /home/he2700/ros2/chapt4/ws_chapt4/build/chapt4_interfaces
+[0.966s] Invoked command in '/home/he2700/ros2/chapt4/ws_chapt4/build/chapt4_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/he2700/ws_moveit/install/moveit_configs_utils:/home/he2700/ws_moveit/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake /home/he2700/ros2/chapt4/ws_chapt4/src/chapt4_interfaces -DCMAKE_INSTALL_PREFIX=/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces
+[0.967s] Invoking command in '/home/he2700/ros2/chapt4/ws_chapt4/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/he2700/ws_moveit/install/moveit_configs_utils:/home/he2700/ws_moveit/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --build /home/he2700/ros2/chapt4/ws_chapt4/build/chapt4_interfaces -- -j6 -l6
+[1.002s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.013s] [  6%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[1.014s] [  9%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.022s] [  9%] Built target ament_cmake_python_copy_chapt4_interfaces
+[1.148s] running egg_info
+[1.148s] creating chapt4_interfaces.egg-info
+[1.148s] writing chapt4_interfaces.egg-info/PKG-INFO
+[1.148s] writing dependency_links to chapt4_interfaces.egg-info/dependency_links.txt
+[1.148s] writing top-level names to chapt4_interfaces.egg-info/top_level.txt
+[1.148s] writing manifest file 'chapt4_interfaces.egg-info/SOURCES.txt'
+[1.151s] reading manifest file 'chapt4_interfaces.egg-info/SOURCES.txt'
+[1.151s] writing manifest file 'chapt4_interfaces.egg-info/SOURCES.txt'
+[1.152s] [  9%] Built target chapt4_interfaces__rs
+[1.166s] [  9%] Built target chapt4_interfaces__cpp
+[1.167s] [ 12%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chapt4_interfaces/srv/detail/face_detector__functions.c.o[0m
+[1.169s] [ 12%] Built target ament_cmake_python_build_chapt4_interfaces_egg
+[1.177s] [ 15%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.177s] [ 18%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.178s] [ 21%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.222s] [ 25%] [32m[1mLinking C shared library libchapt4_interfaces__rosidl_generator_c.so[0m
+[1.259s] [ 25%] Built target chapt4_interfaces__rosidl_generator_c
+[1.271s] [ 31%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.271s] [ 31%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.271s] [ 34%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.305s] [ 37%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/chapt4_interfaces/srv/face_detector__type_support.cpp.o[0m
+[1.322s] [ 40%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/chapt4_interfaces/srv/detail/dds_fastrtps/face_detector__type_support.cpp.o[0m
+[1.324s] [ 43%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/chapt4_interfaces/srv/detail/face_detector__type_support.cpp.o[0m
+[1.407s] [ 46%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/chapt4_interfaces/srv/face_detector__type_support.cpp.o[0m
+[1.419s] [ 53%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/chapt4_interfaces/srv/detail/face_detector__type_support_c.cpp.o[0m
+[1.419s] [ 53%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/chapt4_interfaces/srv/detail/face_detector__type_support.c.o[0m
+[1.458s] [ 56%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_c.so[0m
+[1.460s] [ 59%] [32m[1mLinking C shared library libchapt4_interfaces__rosidl_typesupport_introspection_c.so[0m
+[1.469s] [ 62%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_cpp.so[0m
+[1.496s] [ 62%] Built target chapt4_interfaces__rosidl_typesupport_introspection_c
+[1.497s] [ 62%] Built target chapt4_interfaces__rosidl_typesupport_c
+[1.508s] [ 62%] Built target chapt4_interfaces__rosidl_typesupport_cpp
+[1.567s] [ 65%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[1.570s] [ 68%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[1.610s] [ 71%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[1.624s] [ 71%] Built target chapt4_interfaces__rosidl_typesupport_introspection_cpp
+[1.627s] [ 71%] Built target chapt4_interfaces__rosidl_typesupport_fastrtps_cpp
+[1.669s] [ 71%] Built target chapt4_interfaces__rosidl_typesupport_fastrtps_c
+[1.688s] [ 71%] Built target chapt4_interfaces
+[1.707s] [ 75%] [34m[1mGenerating Python code for ROS interfaces[0m
+[1.900s] [ 75%] Built target chapt4_interfaces__py
+[1.919s] [ 78%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_generator_py.dir/rosidl_generator_py/chapt4_interfaces/srv/_face_detector_s.c.o[0m
+[2.024s] [ 81%] [32m[1mLinking C shared library rosidl_generator_py/chapt4_interfaces/libchapt4_interfaces__rosidl_generator_py.so[0m
+[2.065s] [ 81%] Built target chapt4_interfaces__rosidl_generator_py
+[2.087s] [ 90%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[2.087s] [ 90%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[2.087s] [ 90%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[2.150s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.150s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.150s] [100%] [32m[1mLinking C shared library rosidl_generator_py/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.184s] [100%] Built target chapt4_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[2.184s] [100%] Built target chapt4_interfaces__rosidl_typesupport_c__pyext
+[2.184s] [100%] Built target chapt4_interfaces__rosidl_typesupport_introspection_c__pyext
+[2.194s] Invoked command in '/home/he2700/ros2/chapt4/ws_chapt4/build/chapt4_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/he2700/ws_moveit/install/moveit_configs_utils:/home/he2700/ws_moveit/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --build /home/he2700/ros2/chapt4/ws_chapt4/build/chapt4_interfaces -- -j6 -l6
+[2.201s] Invoking command in '/home/he2700/ros2/chapt4/ws_chapt4/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/he2700/ws_moveit/install/moveit_configs_utils:/home/he2700/ws_moveit/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --install /home/he2700/ros2/chapt4/ws_chapt4/build/chapt4_interfaces
+[2.207s] -- Install configuration: ""
+[2.208s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/ament_index/resource_index/rosidl_interfaces/chapt4_interfaces
+[2.208s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[2.208s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[2.208s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[2.208s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__functions.h
+[2.208s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__struct.h
+[2.208s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__type_support.h
+[2.208s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__functions.c
+[2.208s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/face_detector.h
+[2.208s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[2.208s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_generator_c__visibility_control.h
+[2.208s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/environment/library_path.sh
+[2.208s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/environment/library_path.dsv
+[2.208s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_c.so
+[2.208s] -- Set runtime path of "/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_c.so" to ""
+[2.208s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[2.209s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[2.209s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[2.209s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__rosidl_typesupport_fastrtps_c.h
+[2.209s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[2.209s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.209s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_c.so
+[2.209s] -- Set runtime path of "/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[2.209s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[2.209s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[2.209s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/face_detector.hpp
+[2.209s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[2.209s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__traits.hpp
+[2.209s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__type_support.hpp
+[2.209s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__builder.hpp
+[2.209s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__struct.hpp
+[2.209s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[2.209s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.209s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[2.209s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[2.209s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[2.209s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__rosidl_typesupport_fastrtps_cpp.hpp
+[2.209s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/dds_fastrtps
+[2.209s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[2.209s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.210s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[2.210s] -- Set runtime path of "/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[2.210s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[2.210s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[2.210s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[2.210s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__type_support.c
+[2.210s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__rosidl_typesupport_introspection_c.h
+[2.210s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[2.210s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.210s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_c.so
+[2.210s] -- Set runtime path of "/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[2.210s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_c.so
+[2.210s] -- Set runtime path of "/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_c.so" to ""
+[2.211s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[2.211s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[2.211s] -- Up-to-date: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[2.211s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__rosidl_typesupport_introspection_cpp.hpp
+[2.211s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__type_support.cpp
+[2.211s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_cpp.so
+[2.211s] -- Set runtime path of "/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[2.211s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_cpp.so
+[2.211s] -- Set runtime path of "/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_cpp.so" to ""
+[2.211s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/environment/pythonpath.sh
+[2.211s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/environment/pythonpath.dsv
+[2.211s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/__init__.py
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/__init__.py
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/_face_detector.py
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/_face_detector_s.c
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/libchapt4_interfaces__rosidl_generator_py.so
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_c.c
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[2.212s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.235s] Listing '/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces'...
+[2.236s] Compiling '/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/__init__.py'...
+[2.236s] Listing '/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv'...
+[2.236s] Compiling '/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/__init__.py'...
+[2.236s] Compiling '/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/_face_detector.py'...
+[2.238s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.238s] -- Set runtime path of "/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.238s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.238s] -- Set runtime path of "/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.238s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.238s] -- Set runtime path of "/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.238s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_py.so
+[2.238s] -- Set runtime path of "/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_py.so" to ""
+[2.239s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/ament_index/resource_index/rust_packages/chapt4_interfaces
+[2.239s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/rust
+[2.239s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/rust/src
+[2.239s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/srv.rs
+[2.239s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/lib.rs
+[2.239s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/srv
+[2.239s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/srv/rmw.rs
+[2.239s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/rust/build.rs
+[2.239s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/rust/Cargo.toml
+[2.239s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/srv/FaceDetector.idl
+[2.239s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/srv/FaceDetector.srv
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/srv/FaceDetector_Request.msg
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/srv/FaceDetector_Response.msg
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/ament_index/resource_index/package_run_dependencies/chapt4_interfaces
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/ament_index/resource_index/parent_prefix_path/chapt4_interfaces
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/environment/ament_prefix_path.sh
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/environment/ament_prefix_path.dsv
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/environment/path.sh
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/environment/path.dsv
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.bash
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.sh
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.zsh
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.dsv
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/package.dsv
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/ament_index/resource_index/packages/chapt4_interfaces
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cExport.cmake
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cExport-noconfig.cmake
+[2.240s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cppExport.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cExport.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cppExport.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_pyExport.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[2.241s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake-extras.cmake
+[2.242s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.242s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.242s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[2.242s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[2.242s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.242s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.242s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[2.242s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfacesConfig.cmake
+[2.242s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfacesConfig-version.cmake
+[2.242s] -- Installing: /home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/share/chapt4_interfaces/package.xml
+[2.245s] Invoked command in '/home/he2700/ros2/chapt4/ws_chapt4/build/chapt4_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/he2700/ws_moveit/install/moveit_configs_utils:/home/he2700/ws_moveit/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --install /home/he2700/ros2/chapt4/ws_chapt4/build/chapt4_interfaces

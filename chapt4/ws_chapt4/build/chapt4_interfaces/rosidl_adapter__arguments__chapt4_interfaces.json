@@ -1,0 +1,6 @@
+{
+  "package_name": "chapt4_interfaces",
+  "non_idl_tuples": [
+    "/home/he2700/ros2/chapt4/ws_chapt4/src/chapt4_interfaces:srv/FaceDetector.srv"
+  ]
+}

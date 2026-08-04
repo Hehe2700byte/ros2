@@ -1,0 +1,23 @@
+[0.303s] Invoking command in '/home/he2700/ros2/chapt4/ws_chapt4/src/demo_python_service': AMENT_PREFIX_PATH=/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/he2700/ros2/chapt4/ws_chapt4/install/demo_python_service/lib/python3.10/site-packages:/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_service build --build-base /home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/build install --record /home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/install.log --install-scripts $base/lib/demo_python_service --single-version-externally-managed install_data
+[0.411s] running egg_info
+[0.411s] writing ../../build/demo_python_service/demo_python_service.egg-info/PKG-INFO
+[0.411s] writing dependency_links to ../../build/demo_python_service/demo_python_service.egg-info/dependency_links.txt
+[0.411s] writing entry points to ../../build/demo_python_service/demo_python_service.egg-info/entry_points.txt
+[0.411s] writing requirements to ../../build/demo_python_service/demo_python_service.egg-info/requires.txt
+[0.411s] writing top-level names to ../../build/demo_python_service/demo_python_service.egg-info/top_level.txt
+[0.412s] reading manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'
+[0.412s] adding license file 'LICENSE'
+[0.412s] writing manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'
+[0.412s] running build
+[0.412s] running build_py
+[0.413s] running install
+[0.413s] running install_lib
+[0.415s] running install_data
+[0.415s] creating /home/he2700/ros2/chapt4/ws_chapt4/install/demo_python_service/share/demo_python_service/resource
+[0.415s] copying resource/default.jpg -> /home/he2700/ros2/chapt4/ws_chapt4/install/demo_python_service/share/demo_python_service/resource
+[0.415s] running install_egg_info
+[0.415s] removing '/home/he2700/ros2/chapt4/ws_chapt4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service-0.0.0-py3.10.egg-info' (and everything under it)
+[0.415s] Copying ../../build/demo_python_service/demo_python_service.egg-info to /home/he2700/ros2/chapt4/ws_chapt4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service-0.0.0-py3.10.egg-info
+[0.415s] running install_scripts
+[0.425s] writing list of installed files to '/home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/install.log'
+[0.437s] Invoked command in '/home/he2700/ros2/chapt4/ws_chapt4/src/demo_python_service' returned '0': AMENT_PREFIX_PATH=/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/he2700/ros2/chapt4/ws_chapt4/install/demo_python_service/lib/python3.10/site-packages:/home/he2700/ros2/chapt4/ws_chapt4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_service build --build-base /home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/build install --record /home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/install.log --install-scripts $base/lib/demo_python_service --single-version-externally-managed install_data

@@ -1,0 +1,25 @@
+[0.318s] Invoking command in '/home/he2700/ros2/chapt4/ws_chapt4/src/demo_python_service': PYTHONPATH=/home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/he2700/ros2/chapt4/ws_chapt4/install/demo_python_service/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_service build --build-base /home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/build install --record /home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/install.log --install-scripts $base/lib/demo_python_service --single-version-externally-managed install_data
+[0.429s] running egg_info
+[0.429s] writing ../../build/demo_python_service/demo_python_service.egg-info/PKG-INFO
+[0.429s] writing dependency_links to ../../build/demo_python_service/demo_python_service.egg-info/dependency_links.txt
+[0.429s] writing entry points to ../../build/demo_python_service/demo_python_service.egg-info/entry_points.txt
+[0.430s] writing requirements to ../../build/demo_python_service/demo_python_service.egg-info/requires.txt
+[0.430s] writing top-level names to ../../build/demo_python_service/demo_python_service.egg-info/top_level.txt
+[0.431s] reading manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'
+[0.431s] adding license file 'LICENSE'
+[0.431s] writing manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'
+[0.431s] running build
+[0.432s] running build_py
+[0.432s] copying demo_python_service/learn_face_detect.py -> /home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/build/lib/demo_python_service
+[0.432s] running install
+[0.432s] running install_lib
+[0.432s] copying /home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/build/lib/demo_python_service/learn_face_detect.py -> /home/he2700/ros2/chapt4/ws_chapt4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service
+[0.432s] byte-compiling /home/he2700/ros2/chapt4/ws_chapt4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service/learn_face_detect.py to learn_face_detect.cpython-310.pyc
+[0.433s] running install_data
+[0.433s] running install_egg_info
+[0.434s] removing '/home/he2700/ros2/chapt4/ws_chapt4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service-0.0.0-py3.10.egg-info' (and everything under it)
+[0.434s] Copying ../../build/demo_python_service/demo_python_service.egg-info to /home/he2700/ros2/chapt4/ws_chapt4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service-0.0.0-py3.10.egg-info
+[0.434s] running install_scripts
+[0.445s] Installing learn_face_detect script to /home/he2700/ros2/chapt4/ws_chapt4/install/demo_python_service/lib/demo_python_service
+[0.445s] writing list of installed files to '/home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/install.log'
+[0.457s] Invoked command in '/home/he2700/ros2/chapt4/ws_chapt4/src/demo_python_service' returned '0': PYTHONPATH=/home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/he2700/ros2/chapt4/ws_chapt4/install/demo_python_service/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_service build --build-base /home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/build install --record /home/he2700/ros2/chapt4/ws_chapt4/build/demo_python_service/install.log --install-scripts $base/lib/demo_python_service --single-version-externally-managed install_data
